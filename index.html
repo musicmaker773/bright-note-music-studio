@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bright Note Music Studio offers warm, personalized piano, guitar, and voice lessons for kids, teens, and adults."
+    />
+    <title>Bright Note Music Studio | Piano, Guitar, and Voice Lessons</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Bright Note Music Studio home">
+        <span class="brand-mark" aria-hidden="true">&#9834;</span>
+        <span>
+          <strong>Bright Note</strong>
+          <small>Music Studio</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Primary navigation" data-nav>
+        <a href="#lessons">Lessons</a>
+        <a href="#approach">Approach</a>
+        <a href="#adults">Adults</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Piano, guitar, and voice lessons in a kind, steady studio</p>
+          <h1 id="hero-title">Music lessons that help students feel capable, heard, and excited to grow.</h1>
+          <p class="hero-text">
+            Bright Note Music Studio teaches kids, teens, and adults with patient instruction,
+            practical goals, and a warm relationship-first approach.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#contact">Start a conversation</a>
+            <a class="button secondary" href="#lessons">Explore lessons</a>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="assets/studio-hero.png" alt="A warm music studio with piano keys, guitar, and sheet music" />
+          <figcaption>
+            <strong>Daytime openings available</strong>
+            <span>Adult beginners and returning musicians are welcome.</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="intro-band" aria-label="Studio highlights">
+        <div>
+          <span class="stat">3</span>
+          <p>Lesson paths: piano, guitar, and voice</p>
+        </div>
+        <div>
+          <span class="stat">Kids + teens</span>
+          <p>Confidence-building lessons for school-age students</p>
+        </div>
+        <div>
+          <span class="stat">Adults</span>
+          <p>Welcoming daytime lessons for beginners and refreshers</p>
+        </div>
+      </section>
+
+      <section class="section two-column" id="lessons">
+        <div class="section-copy">
+          <p class="eyebrow">What We Teach</p>
+          <h2>Clear instruction for the instrument your student loves.</h2>
+          <p>
+            Lessons are shaped around each student&rsquo;s age, personality, and goals. Some students
+            want to read music fluently, some want to sing with confidence, and some simply need
+            a teacher who makes practice feel possible.
+          </p>
+        </div>
+        <div class="lesson-grid">
+          <article class="lesson-card">
+            <span aria-hidden="true">&#9836;</span>
+            <h3>Piano</h3>
+            <p>Foundational technique, reading, rhythm, chords, and expressive playing.</p>
+          </article>
+          <article class="lesson-card">
+            <span aria-hidden="true">&#9833;</span>
+            <h3>Guitar</h3>
+            <p>Chords, strumming, melodies, music reading, and songs students recognize.</p>
+          </article>
+          <article class="lesson-card">
+            <span aria-hidden="true">&#9835;</span>
+            <h3>Voice</h3>
+            <p>Healthy singing habits, pitch, breath, confidence, and musical storytelling.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section approach" id="approach">
+        <div class="section-heading">
+          <p class="eyebrow">For Parents</p>
+          <h2>A studio parents can trust and students can settle into.</h2>
+        </div>
+        <div class="approach-grid">
+          <article>
+            <h3>Warm structure</h3>
+            <p>Students know what to work on and why, without pressure that takes the joy out of music.</p>
+          </article>
+          <article>
+            <h3>Age-aware teaching</h3>
+            <p>Younger students get playful, concrete steps. Teens get more ownership and room for their tastes.</p>
+          </article>
+          <article>
+            <h3>Steady communication</h3>
+            <p>Families get clear guidance on practice expectations, progress, and next steps.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section adult-section" id="adults">
+        <div class="adult-panel">
+          <p class="eyebrow">Daytime Lessons</p>
+          <h2>Adults do not need to &ldquo;catch up&rdquo; before starting.</h2>
+          <p>
+            Whether you are brand new, returning after years away, or finally making room for
+            something creative, Bright Note offers patient daytime lessons that meet you where
+            you are.
+          </p>
+          <ul class="check-list">
+            <li>Beginner-friendly piano, guitar, and voice</li>
+            <li>Flexible goals: songs, fundamentals, confidence, or relaxation</li>
+            <li>Calm daytime slots that work well for remote workers, retirees, and parents</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section testimonial-section" aria-label="Testimonials">
+        <blockquote>
+          &ldquo;Our daughter went from nervous to proud. She always knows what to practice, and she feels
+          encouraged every step of the way.&rdquo;
+        </blockquote>
+        <p>Parent of a Bright Note piano student</p>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2>Tell us a little about the student and the instrument.</h2>
+          <p>
+            Bright Note Music Studio will reply with current openings, lesson options, and a simple
+            next step.
+          </p>
+        </div>
+        <form class="contact-form" action="mailto:hello@brightnotemusicstudio.com" method="post" enctype="text/plain">
+          <label>
+            Name
+            <input type="text" name="name" autocomplete="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" autocomplete="email" required />
+          </label>
+          <label>
+            Student age
+            <select name="student-age" required>
+              <option value="">Choose one</option>
+              <option>Child</option>
+              <option>Teen</option>
+              <option>Adult</option>
+            </select>
+          </label>
+          <label>
+            Interested in
+            <select name="lesson-interest" required>
+              <option value="">Choose one</option>
+              <option>Piano</option>
+              <option>Guitar</option>
+              <option>Voice</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+          <label class="full">
+            Message
+            <textarea name="message" rows="5" placeholder="Share goals, schedule needs, or any questions."></textarea>
+          </label>
+          <button class="button primary full" type="submit">Email Bright Note</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Bright Note Music Studio</p>
+      <a href="mailto:hello@brightnotemusicstudio.com">hello@brightnotemusicstudio.com</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
